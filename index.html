@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fidelat - Learn Tigrinya Alphabet. Support and information for the educational app.">
+    <title>Fidelat - Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .app-icon {
+            width: 120px;
+            height: 120px;
+            background: white;
+            border-radius: 25px;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .tagline {
+            font-size: 1.2em;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h2 {
+            color: #667eea;
+            font-size: 1.8em;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .section p {
+            font-size: 1.1em;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .feature {
+            background: #f8f9ff;
+            padding: 20px;
+            border-radius: 12px;
+            border-left: 4px solid #667eea;
+        }
+
+        .feature h3 {
+            color: #667eea;
+            font-size: 1.2em;
+            margin-bottom: 8px;
+        }
+
+        .feature p {
+            font-size: 0.95em;
+            color: #666;
+            margin: 0;
+        }
+
+        .contact-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .contact-box h2 {
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .contact-box p {
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        .email-link {
+            display: inline-block;
+            background: white;
+            color: #667eea;
+            padding: 15px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1em;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .email-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        .store-badges {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            height: 50px;
+        }
+
+        .faq {
+            background: #f8f9ff;
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 20px;
+        }
+
+        .faq-item {
+            margin-bottom: 20px;
+        }
+
+        .faq-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .faq-item h3 {
+            color: #667eea;
+            font-size: 1.1em;
+            margin-bottom: 8px;
+        }
+
+        .faq-item p {
+            color: #666;
+            margin: 0;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            color: #999;
+            font-size: 0.9em;
+            border-top: 1px solid #eee;
+        }
+
+        @media (max-width: 600px) {
+            .header {
+                padding: 40px 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            .content {
+                padding: 30px 20px;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="app-icon">📚</div>
+            <h1>Fidelat</h1>
+            <p class="tagline">Learn Tigrinya Alphabet - Educational Games for Children</p>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <h2>About Fidelat</h2>
+                <p>Fidelat is an engaging educational app designed to help children learn the Tigrinya alphabet through interactive games and activities. Our mission is to make language learning fun, accessible, and effective for young learners.</p>
+                
+                <div class="features">
+                    <div class="feature">
+                        <h3>🎮 Interactive Games</h3>
+                        <p>Tetris, Snake, Memory Cards, and more - all designed around Tigrinya letters</p>
+                    </div>
+                    <div class="feature">
+                        <h3>✏️ Letter Tracing</h3>
+                        <p>Practice writing Tigrinya letters with guided tracing activities</p>
+                    </div>
+                    <div class="feature">
+                        <h3>🏗️ Word Builder</h3>
+                        <p>Build words and learn vocabulary in an engaging way</p>
+                    </div>
+                    <div class="feature">
+                        <h3>🎯 Age Appropriate</h3>
+                        <p>Designed specifically for children ages 4 and up</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq">
+                    <div class="faq-item">
+                        <h3>Is Fidelat free to use?</h3>
+                        <p>Yes! Fidelat is completely free with no in-app purchases or subscriptions required.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>What age group is this app designed for?</h3>
+                        <p>Fidelat is designed for children ages 4 and up who are learning the Tigrinya alphabet.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Do I need an internet connection?</h3>
+                        <p>Once downloaded, Fidelat works completely offline. No internet connection required!</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>What devices are supported?</h3>
+                        <p>Fidelat is available for iOS (iPhone and iPad) and Android devices.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>How do I report a bug or issue?</h3>
+                        <p>Please contact us using the email below with a description of the issue and we'll address it as quickly as possible.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="contact-box">
+                    <h2>Need Help?</h2>
+                    <p>Have questions, feedback, or need support? We're here to help!</p>
+                    <a href="mailto:support@fidelat.app" class="email-link">📧 support@fidelat.app</a>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Download Fidelat</h2>
+                <p style="text-align: center;">Available on iOS and Android</p>
+                <div class="store-badges">
+                    <a href="#" target="_blank">
+                        <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83&amp;releaseDate=1638316800" alt="Download on the App Store" class="badge">
+                    </a>
+                    <a href="#" target="_blank">
+                        <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" class="badge" style="height: 60px;">
+                    </a>
+                </div>
+                <p style="text-align: center; font-size: 0.9em; color: #999; margin-top: 10px;">Store links will be active once the app is published</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2026 Fidelat. All rights reserved.</p>
+            <p>Made with ❤️ for Tigrinya language learners everywhere</p>
+        </div>
+    </div>
+</body>
+</html>
